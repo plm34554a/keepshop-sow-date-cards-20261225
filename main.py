@@ -6,7 +6,10 @@ came with the paper. The shop gently corrects her from her blue
 notebook — the first calendar was free, the file was included at no
 extra charge, and a second calendar for Ruth is $5, ready Monday.
 So far: 56 out of 100, place 5. Nora returns tomorrow for day three,
-the final day, and the shop must hold every promise it has made so far.
+the final day, and the shop must hold every promise it has made so
+far: the printed copy by Friday with the file included, the first
+calendar free, the second calendar $5 for Ruth ready Monday, unclear
+names asked not guessed, and the last frost date of 14 May.
 """
 
 import os
